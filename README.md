@@ -8,7 +8,8 @@ A modern, aesthetic, and fully functional **Café Locator Web App** built using 
 
 ## 🖼️ Preview
 
-![Café Finder Screenshot](https://i.ibb.co/0G1x3gq/cafe-finder-preview.png)
+<img width="890" height="917" alt="image" src="https://github.com/user-attachments/assets/fe1a6b96-9e0d-48b0-a980-8ba70ce17baa" />
+
 
 > Find your next favorite coffee spot — nearby or anywhere in the world! 🌍☕
 
